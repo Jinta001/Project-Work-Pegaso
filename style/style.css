@@ -1,0 +1,220 @@
+:root{
+    --bg: #ffffff;
+    --text: #111827;     
+    --muted: #6b7280;    
+    --line: #e5e7eb;     
+    --soft: #f9fafb;     
+    --accent: #0f766e;   
+    --radius: 14px;
+    --container: 980px;
+  }
+  
+  *{ box-sizing: border-box; }
+  
+  html, body{
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+  }
+  
+  /* Layout centrale */
+  .container{
+    width: min(var(--container), calc(100% - 40px));
+    margin: 0 auto;
+  }
+  
+  
+  
+  /* Header*/
+  .site-header{
+    padding: 34px 0 22px;
+    border-bottom: 1px solid var(--line);
+  }
+
+    .logo{
+    max-width: 180px;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    }
+  
+  .kicker{
+    margin: 0 0 8px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    font-size: 0.82rem;
+  }
+  
+  h1{
+    margin: 0;
+    font-size: clamp(2rem, 3.2vw, 2.6rem);
+    line-height: 1.1;
+  }
+  
+  .subtitle{
+    margin: 10px 0 0;
+    color: var(--muted);
+    max-width: 70ch;
+  }
+  
+  /* Box “ultimo report”*/
+  .latest{
+    margin-top: 18px;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    align-items: center;
+    background: #fff;
+  }
+  
+  .latest-label{
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  
+  .latest-title{
+    margin: 4px 0 2px;
+    font-weight: 700;
+  }
+  
+  .latest-note{
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  
+  /* Sezioni */
+  .section{ padding: 26px 0; }
+  .section-muted{
+    background: var(--soft);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  
+  h2{
+    margin: 0 0 10px;
+    font-size: 1.35rem;
+  }
+  p{ margin: 10px 0; }
+  
+  /* Cards*/
+  .grid{
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  
+  .card{
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px;
+    background: #fff;
+  }
+  
+  .card h3{
+    margin: 0 0 8px;
+    font-size: 1rem;
+  }
+  
+  .metric{
+    margin: 0 0 6px;
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: var(--accent);
+  }
+  
+  .desc{
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  
+  .note{
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  
+  /* Bottoni e link */
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    min-width: 120px;
+  }
+  
+  .link{
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .link:hover{ text-decoration: underline; }
+  
+  a:focus, .btn:focus{
+    outline: 3px solid rgba(15,118,110,0.35);
+    outline-offset: 2px;
+  }
+  
+  /* Tabella download*/
+  .table-wrap{
+    margin-top: 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: auto;
+    background: #fff;
+  }
+  
+  .table{
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+  }
+  
+  .table th, .table td{
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  
+  .table thead th{
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 0.9rem;
+    background: #fff;
+  }
+  
+  .right{ text-align: right; }
+  
+  .site-footer{
+    padding: 18px 0 28px;
+    border-top: 1px solid var(--line);
+  }
+  
+  .foot{
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  
+  /* Responsive */
+  @media (max-width: 900px){
+    .grid{ grid-template-columns: 1fr; }
+    .latest{ grid-template-columns: 1fr; }
+    .btn{ width: 100%; }
+  }
